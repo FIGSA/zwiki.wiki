@@ -1,5 +1,5 @@
 Welcome to the zwiki wiki!
 
-* Giphy
+* Giphysnap
 * Emojis
 * Tropes
